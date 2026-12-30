@@ -139,4 +139,6 @@ Window > General > Test Runner で実行します。
 
 ## ライセンス
 
+閲覧のための公開です。著作権は作者（澤井直輝）にあり、無断での複製・改変・再配布・利用は認めていません。詳しくは [LICENSE](LICENSE) を参照してください。
+
 - 日本語フォント: M PLUS Rounded 1c(SIL Open Font License 1.1)。`Assets/SportsGame/Resources/Fonts/LICENSE_GameFont.txt` を参照。
